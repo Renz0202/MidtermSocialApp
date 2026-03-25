@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "405031827317",
+    "project_id": "socialtok-d9ab4",
+    "storage_bucket": "socialtok-d9ab4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405031827317:android:7738bd823b16868e5f853c",
+        "android_client_info": {
+          "package_name": "com.example.socialtok"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo-FqOix5s7hPZPw4xImqAUYl5cPB-M8c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
