@@ -12,7 +12,7 @@ void main() async {
   if (kIsWeb) {
     await Firebase.initializeApp(
       options: const FirebaseOptions(
-        apiKey: "",
+        apiKey: "AIzaSyCA13chhX8KsAtdjy2aLVajhohmz37Z6ms",
         authDomain: "<YOUR_AUTH_DOMAIN>", // TODO: Fill from Firebase Console
         projectId: "social-app1-db10f",
         storageBucket: "social-app1-db10f.firebasestorage.app",
